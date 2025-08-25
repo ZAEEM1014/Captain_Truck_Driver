@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "953986123989",
+    "project_id": "captain-truck-b1f5e",
+    "storage_bucket": "captain-truck-b1f5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953986123989:android:3ed597e3063bddfa0e3a5c",
+        "android_client_info": {
+          "package_name": "com.captaintruck.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQHuZtY9Mvm2ZMEuXpcLZtzmXFXRg8e-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953986123989:android:1f25a301832c4aa90e3a5c",
+        "android_client_info": {
+          "package_name": "com.captaintruck.driver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQHuZtY9Mvm2ZMEuXpcLZtzmXFXRg8e-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
